@@ -1,0 +1,91 @@
+{
+  "colors": [
+    { "id": "black", "label": "Black", "value": "#252525" },
+    { "id": "sage", "label": "Sage", "value": "#b9cbcb" },
+    { "id": "white", "label": "White", "value": "#ffffff" },
+    { "id": "teal", "label": "Teal", "value": "#00504c" },
+    { "id": "red", "label": "Red", "value": "#d51e32" }
+  ],
+  "products": [
+    {
+      "id": "tiger-medium-red",
+      "styleId": "tiger-medium",
+      "title": "Tiger Medium",
+      "price": 250,
+      "imageUrl": "https://raw.githubusercontent.com/shaikh88/product-catalog-data/main/images/product-05.png",
+      "colorId": "red",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "availableColors": ["black", "sage", "white", "teal", "red"],
+      "description": [
+        "A comfortable everyday cotton T-shirt.",
+        "Short-sleeved T-shirt.",
+        "Round neck.",
+        "Pair it with casual trousers and sneakers."
+      ]
+    },
+    {
+      "id": "tiger-medium-teal",
+      "styleId": "tiger-medium",
+      "title": "Tiger Medium",
+      "price": 250,
+      "imageUrl": "https://raw.githubusercontent.com/shaikh88/product-catalog-data/main/images/product-04.png",
+      "colorId": "teal",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "availableColors": ["black", "sage", "white", "teal", "red"],
+      "description": [
+        "A comfortable everyday cotton T-shirt.",
+        "Short-sleeved T-shirt.",
+        "Round neck.",
+        "Pair it with casual trousers and sneakers."
+      ]
+    },
+    {
+      "id": "tiger-medium-sage",
+      "styleId": "tiger-medium",
+      "title": "Tiger Medium",
+      "price": 250,
+      "imageUrl": "https://raw.githubusercontent.com/shaikh88/product-catalog-data/main/images/product-02.png",
+      "colorId": "sage",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "availableColors": ["black", "sage", "white", "teal", "red"],
+      "description": [
+        "A comfortable everyday cotton T-shirt.",
+        "Short-sleeved T-shirt.",
+        "Round neck.",
+        "Pair it with casual trousers and sneakers."
+      ]
+    },
+    {
+      "id": "tiger-medium-black",
+      "styleId": "tiger-medium",
+      "title": "Tiger Medium",
+      "price": 250,
+      "imageUrl": "https://raw.githubusercontent.com/shaikh88/product-catalog-data/main/images/product-03.png",
+      "colorId": "black",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "availableColors": ["black", "sage", "white", "teal", "red"],
+      "description": [
+        "A comfortable everyday cotton T-shirt.",
+        "Short-sleeved T-shirt.",
+        "Round neck.",
+        "Pair it with casual trousers and sneakers."
+      ]
+    },
+    {
+      "id": "tiger-medium-white",
+      "styleId": "tiger-medium",
+      "title": "Tiger Medium",
+      "price": 250,
+      "imageUrl": "https://raw.githubusercontent.com/shaikh88/product-catalog-data/main/images/product-01.png",
+      "colorId": "white",
+      "availableSizes": ["S", "M", "L", "XL"],
+      "availableColors": ["black", "sage", "white", "teal", "red"],
+      "description": [
+        "A comfortable everyday cotton T-shirt.",
+        "Short-sleeved T-shirt.",
+        "Round neck.",
+        "Pair it with casual trousers and sneakers."
+      ]
+    }
+  ]
+}
